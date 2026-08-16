@@ -1,0 +1,5 @@
+../app/src/task_adc_interface.c:67:6:open_adc	4
+../app/src/task_adc_interface.c:101:6:release_adc	2
+../app/src/task_adc_interface.c:120:6:write_adc	1
+../app/src/task_adc_interface.c:126:12:read_adc	5
+../app/src/task_adc_interface.c:158:6:ioctl_adc	11

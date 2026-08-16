@@ -1,0 +1,5 @@
+../app/src/task_uart_interface.c:67:6:open_uart	7
+../app/src/task_uart_interface.c:107:6:release_uart	4
+../app/src/task_uart_interface.c:142:12:write_uart	6
+../app/src/task_uart_interface.c:171:12:read_uart	5
+../app/src/task_uart_interface.c:192:6:ioctl_uart	6

@@ -1,0 +1,2 @@
+../app/src/task_uart.c:79:6:task_uart_tx	48	static
+../app/src/task_uart.c:140:6:task_uart_rx	56	static

@@ -1,0 +1,5 @@
+../app/src/app_it.c:64:6:app_it_init	1
+../app/src/app_it.c:83:6:HAL_GPIO_EXTI_Callback	1
+../app/src/app_it.c:98:6:HAL_UART_TxCpltCallback	3
+../app/src/app_it.c:114:6:HAL_UART_RxCpltCallback	7
+../app/src/app_it.c:147:6:HAL_UART_ErrorCallback	2

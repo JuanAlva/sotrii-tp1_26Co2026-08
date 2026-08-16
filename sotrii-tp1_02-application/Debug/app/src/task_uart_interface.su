@@ -1,0 +1,5 @@
+../app/src/task_uart_interface.c:67:6:open_uart	56	static,ignoring_inline_asm
+../app/src/task_uart_interface.c:107:6:release_uart	32	static
+../app/src/task_uart_interface.c:142:12:write_uart	40	static
+../app/src/task_uart_interface.c:171:12:read_uart	40	static
+../app/src/task_uart_interface.c:192:6:ioctl_uart	48	static
